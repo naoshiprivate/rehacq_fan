@@ -1,6 +1,6 @@
 ### [【高橋弘樹vs今野忍】聞きたいニュース！視聴者の質問に答えるニュース番組【ReHacQ生配信】](https://www.youtube.com/watch?v=GNZ4bjp1Igw)
 [![](https://img.youtube.com/vi/GNZ4bjp1Igw/sddefault.jpg)](https://www.youtube.com/watch?v=GNZ4bjp1Igw)
 -   公開日: 2026-11-28
--   視聴数: 427,988
--   **いいね数: 2,714**
+-   視聴数: 432,722
+-   **いいね数: 2,722**
 -   出演者: [今野忍](/rehacq_fan/people/今野忍 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
