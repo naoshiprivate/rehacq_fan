@@ -1,6 +1,6 @@
 ### [【キズナアイvsひろゆき】VTubeの始祖が語るリアル！奇跡の10年…成功と苦悩とは？【ReHacQvs吉田尚記】](https://www.youtube.com/watch?v=Boku2nm1qqk)
 [![](https://img.youtube.com/vi/Boku2nm1qqk/sddefault.jpg)](https://www.youtube.com/watch?v=Boku2nm1qqk)
 -   公開日: 2026-12-03
--   視聴数: 5,629
--   **いいね数: 280**
+-   視聴数: 10,769
+-   **いいね数: 568**
 -   出演者: 
