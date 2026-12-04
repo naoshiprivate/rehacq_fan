@@ -1,31 +1,31 @@
+1.  [【ReHacQ討論会】三島市長選挙ネット討論会【石井まさとvsいたみ雅治vs豊岡たけしvs本間雄次郎vs本庄美奈子】](/rehacq_fan/ids/YiI-nyQ9grU "wikilink")
+    -   公開日: 2026-12-04
+    -   視聴数: 2,581
+    -   **いいね数: 71**
+    -   出演者: 
+    - [![](https://img.youtube.com/vi/YiI-nyQ9grU/hqdefault.jpg)](https://www.youtube.com/watch?v=YiI-nyQ9grU)
+1.  [【円安vs日本経済】金融のプロが徹底解説!!日本は金融政策を具体的にどう改善すべきか!?【内田稔＆熊野英生＆山口真由＆ReHacQ】](/rehacq_fan/ids/-h1lbqr2K5A "wikilink")
+    -   公開日: 2026-12-04
+    -   視聴数: 32,120
+    -   **いいね数: 248**
+    -   出演者: 
+    - [![](https://img.youtube.com/vi/-h1lbqr2K5A/hqdefault.jpg)](https://www.youtube.com/watch?v=-h1lbqr2K5A)
 1.  [【ひろゆきvsキズナアイ】トップVTuberが語る奇跡の10年…成功と苦悩とは？【ReHacQvs吉田尚記】](/rehacq_fan/ids/Boku2nm1qqk "wikilink")
     -   公開日: 2026-12-03
-    -   視聴数: 158,372
-    -   **いいね数: 1,492**
+    -   視聴数: 202,795
+    -   **いいね数: 1,784**
     -   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), キズナアイ, 吉田尚記
     - [![](https://img.youtube.com/vi/Boku2nm1qqk/hqdefault.jpg)](https://www.youtube.com/watch?v=Boku2nm1qqk)
+1.  [【メディア初！貴重映像】元死刑囚 袴田巌…無罪判決当日の様子！姉・ひで子の闘いは終わらない…なぜ？冤罪なくすには？【ReHacQ高橋弘樹vs冤罪】](/rehacq_fan/ids/HPlEbSlnuvU "wikilink")
+    -   公開日: 2026-12-03
+    -   視聴数: 1
+    -   **いいね数: 7**
+    -   出演者: 
+    - [![](https://img.youtube.com/vi/HPlEbSlnuvU/hqdefault.jpg)](https://www.youtube.com/watch?v=HPlEbSlnuvU)
 1.  [【高橋弘樹vsアルコール依存】あなたは依存症？断酒できないのは意思の弱さ？高橋の断酒体験とは【ReHacQvs垣渕洋一】](/rehacq_fan/ids/E6RGii3Mc9Q "wikilink")
     -   公開日: 2026-12-03
-    -   視聴数: 218,193
-    -   **いいね数: 1,355**
+    -   視聴数: 298,535
+    -   **いいね数: 1,633**
     -   出演者: 垣渕洋一, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/E6RGii3Mc9Q/hqdefault.jpg)](https://www.youtube.com/watch?v=E6RGii3Mc9Q)
-1.  [【高橋弘樹vs辞め日産】クルマづくり22年…なぜ日産デザイナーを辞めた？中国で見た自動車の未来とは？日産アリアの裏側【ReHacQvs田子日出貴】](/rehacq_fan/ids/V7FDY9tb3I0 "wikilink")
-    -   公開日: 2026-12-02
-    -   視聴数: 272,470
-    -   **いいね数: 1,471**
-    -   出演者: 田子日出貴, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
-    - [![](https://img.youtube.com/vi/V7FDY9tb3I0/hqdefault.jpg)](https://www.youtube.com/watch?v=V7FDY9tb3I0)
-1.  [【東出昌大vs熊害】なぜ熊被害が多発!? 有害鳥獣駆除のリアル…捕獲対象から捕殺対象に変わるタイミングとは？【ReHacQvs石名坂豪】](/rehacq_fan/ids/dY0GW-N__mY "wikilink")
-    -   公開日: 2026-12-02
-    -   視聴数: 174,096
-    -   **いいね数: 1,445**
-    -   出演者: [東出昌大](/rehacq_fan/people/東出昌大 "wikilink"), 石名坂豪
-    - [![](https://img.youtube.com/vi/dY0GW-N__mY/hqdefault.jpg)](https://www.youtube.com/watch?v=dY0GW-N__mY)
-1.  [【ReHacQ生配信】テレ東特番の裏話…カエカ騒動で重大発表！？【高橋弘樹】](/rehacq_fan/ids/nY5KhTDvQnA "wikilink")
-    -   公開日: 2026-12-01
-    -   視聴数: 549,181
-    -   **いいね数: 2,445**
-    -   出演者: [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
-    - [![](https://img.youtube.com/vi/nY5KhTDvQnA/hqdefault.jpg)](https://www.youtube.com/watch?v=nY5KhTDvQnA)
 
