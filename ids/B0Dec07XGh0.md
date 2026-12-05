@@ -3,4 +3,4 @@
 -   公開日: 2026-10-05
 -   視聴数: 694,337
 -   **いいね数: 6,001**
--   出演者: 壇蜜, [田中渓](/rehacq_fan/people/田中渓 "wikilink")
+-   出演者: [壇蜜](/rehacq_fan/people/壇蜜 "wikilink"), [田中渓](/rehacq_fan/people/田中渓 "wikilink")
