@@ -1,6 +1,6 @@
 ### [【須賀川拓vsカルロス・ゴーン】直撃再び！逮捕の知られざる舞台裏…「もうやめよう」取材中になぜ苛立った？日産の今「未来も希望もない」【ReHacQ】](https://www.youtube.com/watch?v=mymGZDaRxD4)
 [![](https://img.youtube.com/vi/mymGZDaRxD4/sddefault.jpg)](https://www.youtube.com/watch?v=mymGZDaRxD4)
 -   公開日: 2026-12-06
--   視聴数: 11,205
--   **いいね数: 438**
+-   視聴数: 27,723
+-   **いいね数: 541**
 -   出演者: 
