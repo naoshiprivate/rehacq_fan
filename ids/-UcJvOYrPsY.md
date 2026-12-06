@@ -3,4 +3,4 @@
 -   公開日: 2026-08-16
 -   視聴数: 306,426
 -   **いいね数: 2,071**
--   出演者: 河野有理, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
+-   出演者: [河野有理](/rehacq_fan/people/河野有理 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
