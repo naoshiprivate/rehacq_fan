@@ -3,4 +3,4 @@
 -   公開日: 2026-07-13
 -   視聴数: 208,859
 -   **いいね数: 8,055**
--   出演者: 浦野仁, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
+-   出演者: [浦野仁](/rehacq_fan/people/浦野仁 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
