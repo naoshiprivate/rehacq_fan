@@ -1,6 +1,6 @@
 ### [【ReHacQ生配信】まったり雑談生配信【高橋弘樹】](https://www.youtube.com/watch?v=etA0wdL68mU)
 [![](https://img.youtube.com/vi/etA0wdL68mU/sddefault.jpg)](https://www.youtube.com/watch?v=etA0wdL68mU)
 -   公開日: 2026-05-08
--   視聴数: 248,153
--   **いいね数: 4,163**
+-   視聴数: 248,323
+-   **いいね数: 4,161**
 -   出演者: [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
