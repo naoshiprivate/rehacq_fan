@@ -1,47 +1,53 @@
 # ReHacQ 最近の動画
-1.  [【重度障害の性】赤裸々告白！恋愛・性行為…28歳手足動かない…どうしてる？なぜ一人暮らし？稼ぎは？【乙武洋匡vsウッディ】](/rehacq_fan/ids/id0u5MmuTIE "wikilink")
+1.  [【特別出演！黒田前日銀総裁】激白！安倍総理との秘話とは？任期10年の本音は？デフレ脱却への覚悟【ReHacQ後藤達也vs物価高】](/rehacq_fan/ids/vmICxm5ybS0 "wikilink")
     -   公開日: 2026-12-08
-    -   視聴数: 1,656
-    -   **いいね数: 91**
+    -   視聴数: 5
+    -   **いいね数: 28**
+    -   出演者: 
+    - [![](https://img.youtube.com/vi/vmICxm5ybS0/hqdefault.jpg)](https://www.youtube.com/watch?v=vmICxm5ybS0)
+1.  [【重度障害の性】赤裸々告白！恋愛・性行為…28歳手足動かない…どうしてる？なぜ一人暮らし？稼ぎは？【ReHacQ vs乙武洋匡vsウッディ】](/rehacq_fan/ids/id0u5MmuTIE "wikilink")
+    -   公開日: 2026-12-08
+    -   視聴数: 38,369
+    -   **いいね数: 311**
     -   出演者: 
     - [![](https://img.youtube.com/vi/id0u5MmuTIE/hqdefault.jpg)](https://www.youtube.com/watch?v=id0u5MmuTIE)
 1.  [【ReHacQ生配信】まったり緊急雑談...何を語る？【高橋弘樹vs今野忍vs箕輪厚介】](/rehacq_fan/ids/BB3GMEmO0Zo "wikilink")
     -   公開日: 2026-12-07
-    -   視聴数: 277,871
-    -   **いいね数: 1,878**
+    -   視聴数: 329,587
+    -   **いいね数: 2,261**
     -   出演者: 
     - [![](https://img.youtube.com/vi/BB3GMEmO0Zo/hqdefault.jpg)](https://www.youtube.com/watch?v=BB3GMEmO0Zo)
 1.  [【今野忍vs箕輪厚介vs高橋弘樹】福岡旅最終回！緊急振り返り生配信【ReHacQ旅in福岡⑥鑑賞会】](/rehacq_fan/ids/Ci1FOdaR4vY "wikilink")
     -   公開日: 2026-12-07
-    -   視聴数: 375,766
-    -   **いいね数: 2,480**
+    -   視聴数: 395,869
+    -   **いいね数: 2,870**
     -   出演者: [今野忍](/rehacq_fan/people/今野忍 "wikilink"), [浦野仁](/rehacq_fan/people/浦野仁 "wikilink"), [箕輪厚介](/rehacq_fan/people/箕輪厚介 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/Ci1FOdaR4vY/hqdefault.jpg)](https://www.youtube.com/watch?v=Ci1FOdaR4vY)
 1.  [【ReHacQ vs 修繕積立金問題】2037年タワマン廃墟化！？買った後の落とし穴とは？【榊淳司vs須黒清華】](/rehacq_fan/ids/UayCLdYgwhA "wikilink")
     -   公開日: 2026-12-07
-    -   視聴数: 96,932
-    -   **いいね数: 384**
+    -   視聴数: 115,386
+    -   **いいね数: 474**
     -   出演者: 榊淳司, [須黒清華](/rehacq_fan/people/須黒清華 "wikilink")
     - [![](https://img.youtube.com/vi/UayCLdYgwhA/hqdefault.jpg)](https://www.youtube.com/watch?v=UayCLdYgwhA)
-1.  [【須賀川拓vsカルロス・ゴーン】直撃再び！逮捕の知られざる舞台裏…「もうやめよう」取材中になぜ苛立った？日産の今「未来も希望もない」【ReHacQ】](/rehacq_fan/ids/mymGZDaRxD4 "wikilink")
-    -   公開日: 2026-12-06
-    -   視聴数: 226,778
-    -   **いいね数: 1,657**
-    -   出演者: カルロス・ゴーン, [須賀川拓](/rehacq_fan/people/須賀川拓 "wikilink")
-    - [![](https://img.youtube.com/vi/mymGZDaRxD4/hqdefault.jpg)](https://www.youtube.com/watch?v=mymGZDaRxD4)
 
 # ReHacQの人気動画
 ## 最近の人気動画
 1.  [【吉本ばななvs壇蜜】家族の圧力が重い！？実家脱出で気づいた距離感…“過干渉”に悩んだ日々とは？【ReHacQ】](/rehacq_fan/ids/ZY_aEzeNGWc "wikilink")
     -   公開日: 2026-12-05
-    -   視聴数: 517,909
-    -   **いいね数: 4,256**
+    -   視聴数: 542,695
+    -   **いいね数: 4,526**
     -   出演者: 吉本ばなな, [壇蜜](/rehacq_fan/people/壇蜜 "wikilink")
     - [![](https://img.youtube.com/vi/ZY_aEzeNGWc/hqdefault.jpg)](https://www.youtube.com/watch?v=ZY_aEzeNGWc)
+1.  [【高橋弘樹vsアルコール依存】あなたは依存症？断酒できないのは意思の弱さ？高橋の断酒体験とは【ReHacQvs垣渕洋一】](/rehacq_fan/ids/E6RGii3Mc9Q "wikilink")
+    -   公開日: 2026-12-03
+    -   視聴数: 501,993
+    -   **いいね数: 2,285**
+    -   出演者: 垣渕洋一, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
+    - [![](https://img.youtube.com/vi/E6RGii3Mc9Q/hqdefault.jpg)](https://www.youtube.com/watch?v=E6RGii3Mc9Q)
 1.  [【ReHacQ生配信】テレ東特番の裏話…カエカ騒動で重大発表！？【高橋弘樹】](/rehacq_fan/ids/nY5KhTDvQnA "wikilink")
     -   公開日: 2026-12-01
-    -   視聴数: 593,741
-    -   **いいね数: 2,589**
+    -   視聴数: 594,699
+    -   **いいね数: 2,593**
     -   出演者: [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/nY5KhTDvQnA/hqdefault.jpg)](https://www.youtube.com/watch?v=nY5KhTDvQnA)
 1.  [【箕輪厚介&斎藤幸平&西田亮介】祝！200万人突破…今後どうする！？生配信【ReHacQ高橋弘樹】](/rehacq_fan/ids/d55SFxTMBUM "wikilink")
@@ -56,12 +62,6 @@
     -   **いいね数: 4,556**
     -   出演者: [今野忍](/rehacq_fan/people/今野忍 "wikilink"), 後藤田正純, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/GR_PLvs8SyE/hqdefault.jpg)](https://www.youtube.com/watch?v=GR_PLvs8SyE)
-1.  [【独占告白！本人出演】元死刑囚・袴田巌⋯47年7カ月の獄中生活⋯姉・ひで子が語る！事件から58年で無罪判決なぜ？逮捕に至った経緯は？【ReHacQ高橋弘樹vs冤罪】](/rehacq_fan/ids/ir4kcyHXZXI "wikilink")
-    -   公開日: 2026-11-27
-    -   視聴数: 525,439
-    -   **いいね数: 7,060**
-    -   出演者: 袴田ひで子, 袴田巌, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
-    - [![](https://img.youtube.com/vi/ir4kcyHXZXI/hqdefault.jpg)](https://www.youtube.com/watch?v=ir4kcyHXZXI)
 
 # データ
 ## 出演者別エンゲージメント
@@ -76,7 +76,7 @@
 ## 時系列データ
 #### [2026年12月](videos/202612 "wikilink")
 
--   動画数: 19, 視聴数: 5,370,624, いいね数: 34,688
+-   動画数: 19, 視聴数: 5,580,890, いいね数: 36,388
 
 #### [2026年11月](videos/202611 "wikilink")
 
@@ -84,11 +84,11 @@
 
 #### [2026年10月](videos/202610 "wikilink")
 
--   動画数: 81, 視聴数: 36,418,069, いいね数: 237,770
+-   動画数: 81, 視聴数: 36,427,657, いいね数: 237,826
 
 #### [2026年09月](videos/202609 "wikilink")
 
--   動画数: 76, 視聴数: 29,571,359, いいね数: 171,180
+-   動画数: 76, 視聴数: 29,573,035, いいね数: 171,188
 
 #### [2026年08月](videos/202608 "wikilink")
 
@@ -96,7 +96,7 @@
 
 #### [2026年07月](videos/202607 "wikilink")
 
--   動画数: 96, 視聴数: 16,022,926, いいね数: 222,660
+-   動画数: 96, 視聴数: 16,023,288, いいね数: 222,654
 
 #### [2026年06月](videos/202606 "wikilink")
 
@@ -104,7 +104,7 @@
 
 #### [2026年05月](videos/202605 "wikilink")
 
--   動画数: 111, 視聴数: 28,967,892, いいね数: 423,858
+-   動画数: 111, 視聴数: 29,076,803, いいね数: 424,455
 
 #### [2026年04月](videos/202604 "wikilink")
 
@@ -120,7 +120,7 @@
 
 #### [2026年01月](videos/202601 "wikilink")
 
--   動画数: 90, 視聴数: 25,781,508, いいね数: 347,103
+-   動画数: 90, 視聴数: 25,782,654, いいね数: 347,093
 
 #### [2025年12月](videos/202512 "wikilink")
 
@@ -144,7 +144,7 @@
 
 #### [2025年07月](videos/202507 "wikilink")
 
--   動画数: 76, 視聴数: 24,503,506, いいね数: 390,830
+-   動画数: 76, 視聴数: 24,503,518, いいね数: 390,830
 
 #### [2025年06月](videos/202506 "wikilink")
 
@@ -180,7 +180,7 @@
 
 #### [2024年10月](videos/202410 "wikilink")
 
--   動画数: 72, 視聴数: 23,803,290, いいね数: 344,624
+-   動画数: 72, 視聴数: 23,803,336, いいね数: 344,622
 
 #### [2024年09月](videos/202409 "wikilink")
 
@@ -259,4 +259,4 @@
 -   動画数: 14, 視聴数: 8,571,489, いいね数: 142,504
 
 ---
-2026-12-08 13:15
+2026-12-08 20:15

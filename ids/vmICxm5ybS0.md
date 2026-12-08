@@ -1,0 +1,6 @@
+### [【特別出演！黒田前日銀総裁】激白！安倍総理との秘話とは？任期10年の本音は？デフレ脱却への覚悟【ReHacQ後藤達也vs物価高】](https://www.youtube.com/watch?v=vmICxm5ybS0)
+[![](https://img.youtube.com/vi/vmICxm5ybS0/sddefault.jpg)](https://www.youtube.com/watch?v=vmICxm5ybS0)
+-   公開日: 2026-12-08
+-   視聴数: 5
+-   **いいね数: 28**
+-   出演者: 
