@@ -2,5 +2,5 @@
 [![](https://img.youtube.com/vi/GTwjr_erQEQ/sddefault.jpg)](https://www.youtube.com/watch?v=GTwjr_erQEQ)
 -   公開日: 2026-12-08
 -   視聴数: 3
--   **いいね数: 0**
+-   **いいね数: 15**
 -   出演者: 
