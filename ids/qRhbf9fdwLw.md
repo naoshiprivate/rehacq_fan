@@ -1,6 +1,6 @@
 ### [【ReHacQ生配信】選挙ドットコム編集長が緊急出演...メディアの在り方とは？【高橋弘樹vs鈴木邦和】](https://www.youtube.com/watch?v=qRhbf9fdwLw)
 [![](https://img.youtube.com/vi/qRhbf9fdwLw/sddefault.jpg)](https://www.youtube.com/watch?v=qRhbf9fdwLw)
 -   公開日: 2026-12-09
--   視聴数: 23,205
--   **いいね数: 664**
+-   視聴数: 35,806
+-   **いいね数: 1,152**
 -   出演者: 
