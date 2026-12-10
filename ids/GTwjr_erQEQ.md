@@ -1,6 +1,6 @@
 ### [【高橋弘樹vs国民民主党】玉木代表の次を担うのは誰だ！永田町に次のスターは生まれるのか？若手議員が飛躍するために必要なこと【ReHacQvs伊藤孝恵】](https://www.youtube.com/watch?v=GTwjr_erQEQ)
 [![](https://img.youtube.com/vi/GTwjr_erQEQ/sddefault.jpg)](https://www.youtube.com/watch?v=GTwjr_erQEQ)
--   公開日: 2026-12-08
--   視聴数: 3
--   **いいね数: 37**
+-   公開日: 2026-12-10
+-   視聴数: 14,363
+-   **いいね数: 522**
 -   出演者: 
