@@ -3,4 +3,4 @@
 -   公開日: 2026-03-31
 -   視聴数: 254,385
 -   **いいね数: 3,300**
--   出演者: 吉田尚記, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
+-   出演者: [吉田尚記](/rehacq_fan/people/吉田尚記 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")

@@ -3,4 +3,4 @@
 -   公開日: 2026-12-03
 -   視聴数: 334,517
 -   **いいね数: 2,745**
--   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), キズナアイ, 吉田尚記
+-   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), キズナアイ, [吉田尚記](/rehacq_fan/people/吉田尚記 "wikilink")
