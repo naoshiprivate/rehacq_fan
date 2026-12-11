@@ -36,7 +36,7 @@
 
 # 平均いいね数ランキング
 
-1. [吉村洋文](/rehacq_fan/people/吉村洋文): 12,476 (14)
+1. [吉村洋文](/rehacq_fan/people/吉村洋文): 12,475 (14)
 1. [石丸伸二](/rehacq_fan/people/石丸伸二): 11,261 (191)
 1. [成田悠輔](/rehacq_fan/people/成田悠輔): 7,686 (32)
 1. [西田亮介](/rehacq_fan/people/西田亮介): 7,053 (201)
@@ -45,8 +45,8 @@
 1. [東出昌大](/rehacq_fan/people/東出昌大): 6,322 (27)
 1. [藤井サチ](/rehacq_fan/people/藤井サチ): 6,148 (23)
 1. [勝倉千尋](/rehacq_fan/people/勝倉千尋): 6,066 (14)
-1. [今野忍](/rehacq_fan/people/今野忍): 6,042 (110)
-1. [箕輪厚介](/rehacq_fan/people/箕輪厚介): 5,868 (75)
+1. [今野忍](/rehacq_fan/people/今野忍): 6,043 (110)
+1. [箕輪厚介](/rehacq_fan/people/箕輪厚介): 5,871 (75)
 1. [野村泰紀](/rehacq_fan/people/野村泰紀): 5,788 (34)
 1. [中室牧子](/rehacq_fan/people/中室牧子): 5,683 (11)
 1. [中谷一馬](/rehacq_fan/people/中谷一馬): 5,557 (13)
@@ -60,16 +60,16 @@
 
 # 平均視聴数ランキング
 
-1. [呉座勇一](/rehacq_fan/people/呉座勇一): 728,274 (28)
-1. [吉村洋文](/rehacq_fan/people/吉村洋文): 664,540 (14)
-1. [今野忍](/rehacq_fan/people/今野忍): 592,763 (110)
-1. [石丸伸二](/rehacq_fan/people/石丸伸二): 582,209 (191)
-1. [西田亮介](/rehacq_fan/people/西田亮介): 569,253 (201)
+1. [呉座勇一](/rehacq_fan/people/呉座勇一): 728,319 (28)
+1. [吉村洋文](/rehacq_fan/people/吉村洋文): 664,625 (14)
+1. [今野忍](/rehacq_fan/people/今野忍): 592,808 (110)
+1. [石丸伸二](/rehacq_fan/people/石丸伸二): 582,213 (191)
+1. [西田亮介](/rehacq_fan/people/西田亮介): 569,267 (201)
 1. [中谷一馬](/rehacq_fan/people/中谷一馬): 552,054 (13)
-1. [ひろゆき](/rehacq_fan/people/ひろゆき): 539,696 (290)
+1. [ひろゆき](/rehacq_fan/people/ひろゆき): 539,709 (290)
 1. [中室牧子](/rehacq_fan/people/中室牧子): 538,387 (11)
 1. [音喜多駿](/rehacq_fan/people/音喜多駿): 530,255 (40)
-1. [箕輪厚介](/rehacq_fan/people/箕輪厚介): 526,602 (75)
+1. [箕輪厚介](/rehacq_fan/people/箕輪厚介): 526,934 (75)
 1. [野村泰紀](/rehacq_fan/people/野村泰紀): 521,047 (34)
 1. [東出昌大](/rehacq_fan/people/東出昌大): 520,537 (27)
 1. [成田悠輔](/rehacq_fan/people/成田悠輔): 519,721 (32)
@@ -79,4 +79,4 @@
 1. [テスタ](/rehacq_fan/people/テスタ): 443,562 (12)
 1. [勝倉千尋](/rehacq_fan/people/勝倉千尋): 435,764 (14)
 1. [河村真木子](/rehacq_fan/people/河村真木子): 434,421 (11)
-1. [後藤達也](/rehacq_fan/people/後藤達也): 424,258 (173)
+1. [後藤達也](/rehacq_fan/people/後藤達也): 424,289 (173)
