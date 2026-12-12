@@ -1,32 +1,32 @@
 # ReHacQ 最近の動画
 1.  [【ReHacQ生配信】投資家まったり忘年会2026！【テスタvs井村俊哉vs高橋弘樹】](/rehacq_fan/ids/M7UfIAFYGPk "wikilink")
     -   公開日: 2026-12-12
-    -   視聴数: 31,251
-    -   **いいね数: 713**
+    -   視聴数: 78,071
+    -   **いいね数: 1,021**
     -   出演者: 
     - [![](https://img.youtube.com/vi/M7UfIAFYGPk/hqdefault.jpg)](https://www.youtube.com/watch?v=M7UfIAFYGPk)
 1.  [【まったり緊急生配信】ReHacQの経営危機説について【高橋弘樹】](/rehacq_fan/ids/hKIfqh1nCdU "wikilink")
     -   公開日: 2026-12-11
-    -   視聴数: 517,425
-    -   **いいね数: 3,276**
+    -   視聴数: 524,505
+    -   **いいね数: 3,337**
     -   出演者: [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/hKIfqh1nCdU/hqdefault.jpg)](https://www.youtube.com/watch?v=hKIfqh1nCdU)
 1.  [【ReHacQ討論会】神奈川県逗子市長選挙ネット討論会【高橋弘樹vs田宮秀次郎vs加藤ひでこvs菊池俊一vs高野たけし】](/rehacq_fan/ids/rkZlexOAQ0 "wikilink")
     -   公開日: 2026-12-11
-    -   視聴数: 69,066
-    -   **いいね数: 223**
+    -   視聴数: 69,752
+    -   **いいね数: 224**
     -   出演者: 
     - [![](https://img.youtube.com/vi/_rkZlexOAQ0/hqdefault.jpg)](https://www.youtube.com/watch?v=_rkZlexOAQ0)
 1.  [【FRB&日銀】日米の利上げはどこまで続く!? 金融のプロが日本・アメリカ経済を徹底解説！【鈴木敏之＆永濱利廣＆松尾英里子＆ReHacQ】](/rehacq_fan/ids/tDAocjv-jyU "wikilink")
     -   公開日: 2026-12-11
-    -   視聴数: 99,683
-    -   **いいね数: 310**
+    -   視聴数: 100,545
+    -   **いいね数: 312**
     -   出演者: [松尾英里子](/rehacq_fan/people/松尾英里子 "wikilink"), [永濱利廣](/rehacq_fan/people/永濱利廣 "wikilink"), 鈴木敏之
     - [![](https://img.youtube.com/vi/tDAocjv-jyU/hqdefault.jpg)](https://www.youtube.com/watch?v=tDAocjv-jyU)
 1.  [【ひろゆきvsキズナアイ】激論！VTubeビジネス…VTuberがIPになれない理由とは？【ReHacQvs吉田尚記】](/rehacq_fan/ids/BMhyNE1bus "wikilink")
     -   公開日: 2026-12-11
-    -   視聴数: 100,099
-    -   **いいね数: 874**
+    -   視聴数: 101,479
+    -   **いいね数: 888**
     -   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), キズナアイ, [吉田尚記](/rehacq_fan/people/吉田尚記 "wikilink")
     - [![](https://img.youtube.com/vi/_BMhyNE1bus/hqdefault.jpg)](https://www.youtube.com/watch?v=_BMhyNE1bus)
 
@@ -34,26 +34,26 @@
 ## 最近の人気動画
 1.  [【まったり緊急生配信】ReHacQの経営危機説について【高橋弘樹】](/rehacq_fan/ids/hKIfqh1nCdU "wikilink")
     -   公開日: 2026-12-11
-    -   視聴数: 517,425
-    -   **いいね数: 3,276**
+    -   視聴数: 524,505
+    -   **いいね数: 3,337**
     -   出演者: [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/hKIfqh1nCdU/hqdefault.jpg)](https://www.youtube.com/watch?v=hKIfqh1nCdU)
 1.  [【ReHacQ生配信】選挙ドットコム編集長が緊急出演...メディアの在り方とは？【高橋弘樹vs鈴木邦和】](/rehacq_fan/ids/qRhbf9fdwLw "wikilink")
     -   公開日: 2026-12-09
-    -   視聴数: 544,456
-    -   **いいね数: 3,685**
+    -   視聴数: 545,141
+    -   **いいね数: 3,688**
     -   出演者: 鈴木邦和, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/qRhbf9fdwLw/hqdefault.jpg)](https://www.youtube.com/watch?v=qRhbf9fdwLw)
 1.  [【高橋弘樹vs見城徹】120分ガチ激論！75歳出版界のドンが語る！「誰もが敗者。だから…」激動壮絶人生SP【ReHacQvs箕輪厚介】](/rehacq_fan/ids/XD4oWIySXM8 "wikilink")
     -   公開日: 2026-12-09
-    -   視聴数: 707,081
-    -   **いいね数: 7,267**
+    -   視聴数: 709,143
+    -   **いいね数: 7,281**
     -   出演者: [箕輪厚介](/rehacq_fan/people/箕輪厚介 "wikilink"), 見城徹, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/XD4oWIySXM8/hqdefault.jpg)](https://www.youtube.com/watch?v=XD4oWIySXM8)
 1.  [【吉本ばななvs壇蜜】家族の圧力が重い！？実家脱出で気づいた距離感…“過干渉”に悩んだ日々とは？【ReHacQ】](/rehacq_fan/ids/ZY_aEzeNGWc "wikilink")
     -   公開日: 2026-12-05
-    -   視聴数: 657,442
-    -   **いいね数: 5,506**
+    -   視聴数: 658,412
+    -   **いいね数: 5,514**
     -   出演者: 吉本ばなな, [壇蜜](/rehacq_fan/people/壇蜜 "wikilink")
     - [![](https://img.youtube.com/vi/ZY_aEzeNGWc/hqdefault.jpg)](https://www.youtube.com/watch?v=ZY_aEzeNGWc)
 1.  [【高橋弘樹vs石丸伸二vs石戸諭】激論！メディアと利益相反／広島カープ！まさかのFA獲得…聞きたいニュース【ReHacQ生配信】](/rehacq_fan/ids/PHD-GBaWj3Y "wikilink")
@@ -76,15 +76,15 @@
 ## 時系列データ
 #### [2026年12月](videos/202612 "wikilink")
 
--   動画数: 32, 視聴数: 9,409,197, いいね数: 63,936
+-   動画数: 32, 視聴数: 9,474,341, いいね数: 64,374
 
 #### [2026年11月](videos/202611 "wikilink")
 
--   動画数: 79, 視聴数: 36,927,970, いいね数: 255,314
+-   動画数: 79, 視聴数: 36,955,564, いいね数: 255,378
 
 #### [2026年10月](videos/202610 "wikilink")
 
--   動画数: 81, 視聴数: 36,578,681, いいね数: 238,324
+-   動画数: 81, 視聴数: 36,597,969, いいね数: 238,388
 
 #### [2026年09月](videos/202609 "wikilink")
 
@@ -96,7 +96,7 @@
 
 #### [2026年07月](videos/202607 "wikilink")
 
--   動画数: 96, 視聴数: 16,082,338, いいね数: 222,790
+-   動画数: 96, 視聴数: 16,082,716, いいね数: 222,790
 
 #### [2026年06月](videos/202606 "wikilink")
 
@@ -108,19 +108,19 @@
 
 #### [2026年04月](videos/202604 "wikilink")
 
--   動画数: 96, 視聴数: 28,304,760, いいね数: 390,100
+-   動画数: 96, 視聴数: 28,305,481, いいね数: 390,095
 
 #### [2026年03月](videos/202603 "wikilink")
 
--   動画数: 89, 視聴数: 26,155,604, いいね数: 305,694
+-   動画数: 89, 視聴数: 26,155,655, いいね数: 305,692
 
 #### [2026年02月](videos/202602 "wikilink")
 
--   動画数: 98, 視聴数: 27,313,387, いいね数: 368,153
+-   動画数: 98, 視聴数: 27,313,589, いいね数: 368,149
 
 #### [2026年01月](videos/202601 "wikilink")
 
--   動画数: 90, 視聴数: 25,906,239, いいね数: 347,509
+-   動画数: 90, 視聴数: 25,906,333, いいね数: 347,508
 
 #### [2025年12月](videos/202512 "wikilink")
 
@@ -148,19 +148,19 @@
 
 #### [2025年06月](videos/202506 "wikilink")
 
--   動画数: 78, 視聴数: 20,040,484, いいね数: 331,068
+-   動画数: 78, 視聴数: 20,040,820, いいね数: 331,064
 
 #### [2025年05月](videos/202505 "wikilink")
 
--   動画数: 63, 視聴数: 17,569,701, いいね数: 212,126
+-   動画数: 63, 視聴数: 17,569,752, いいね数: 212,124
 
 #### [2025年04月](videos/202504 "wikilink")
 
--   動画数: 58, 視聴数: 24,366,288, いいね数: 356,918
+-   動画数: 58, 視聴数: 24,366,659, いいね数: 356,916
 
 #### [2025年03月](videos/202503 "wikilink")
 
--   動画数: 61, 視聴数: 15,904,736, いいね数: 259,814
+-   動画数: 61, 視聴数: 15,904,739, いいね数: 259,814
 
 #### [2025年02月](videos/202502 "wikilink")
 
@@ -259,4 +259,4 @@
 -   動画数: 14, 視聴数: 8,586,324, いいね数: 142,521
 
 ---
-2026-12-12 22:15
+2026-12-12 23:15
