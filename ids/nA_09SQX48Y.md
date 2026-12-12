@@ -2,5 +2,5 @@
 [![](https://img.youtube.com/vi/nA_09SQX48Y/sddefault.jpg)](https://www.youtube.com/watch?v=nA_09SQX48Y)
 -   公開日: 2026-12-09
 -   視聴数: 2
--   **いいね数: 9**
+-   **いいね数: 11**
 -   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), 小林幸子
