@@ -1,6 +1,6 @@
 ### [【まったり緊急生配信】ReHacQの経営危機説について【高橋弘樹】](https://www.youtube.com/watch?v=hKIfqh1nCdU)
 [![](https://img.youtube.com/vi/hKIfqh1nCdU/sddefault.jpg)](https://www.youtube.com/watch?v=hKIfqh1nCdU)
 -   公開日: 2026-12-11
--   視聴数: 612,550
--   **いいね数: 3,755**
+-   視聴数: 616,822
+-   **いいね数: 3,771**
 -   出演者: [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
