@@ -2,5 +2,5 @@
 [![](https://img.youtube.com/vi/ROk-ZuWHYFc/sddefault.jpg)](https://www.youtube.com/watch?v=ROk-ZuWHYFc)
 -   公開日: 2025-12-03
 -   視聴数: 21,399
--   **いいね数: 297**
+-   **いいね数: 296**
 -   出演者: 
