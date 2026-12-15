@@ -1,6 +1,6 @@
 ### [【宇内梨沙＆いけちゃん女子旅】「年収上げたい！」元TBSアナの野望と消したい過去【ReHacQ】](https://www.youtube.com/watch?v=rYDFCU3yd9A)
 [![](https://img.youtube.com/vi/rYDFCU3yd9A/sddefault.jpg)](https://www.youtube.com/watch?v=rYDFCU3yd9A)
 -   公開日: 2025-07-13
--   視聴数: 81,420
--   **いいね数: 1,114**
+-   視聴数: 81,838
+-   **いいね数: 1,117**
 -   出演者: [いけちゃん](/rehacq_fan/people/いけちゃん "wikilink"), [宇内梨沙](/rehacq_fan/people/宇内梨沙 "wikilink")
