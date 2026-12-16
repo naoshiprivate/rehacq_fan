@@ -1,32 +1,32 @@
 # ReHacQ 最近の動画
 1.  [【ReHacQ討論会】宮城県丸森町長選挙ネット討論会【高橋弘樹vs鈴木美智子】](/rehacq_fan/ids/D70B33zZ8fU "wikilink")
     -   公開日: 2026-12-16
-    -   視聴数: 20,545
-    -   **いいね数: 125**
+    -   視聴数: 26,928
+    -   **いいね数: 130**
     -   出演者: 
     - [![](https://img.youtube.com/vi/D70B33zZ8fU/hqdefault.jpg)](https://www.youtube.com/watch?v=D70B33zZ8fU)
 1.  [【鈴木おさむvs石丸伸二vs箕輪厚介】令和時代の儲け方は？メディアどうなる？【ReHacQ生配信】](/rehacq_fan/ids/noZuNdJCG9I "wikilink")
     -   公開日: 2026-12-16
-    -   視聴数: 138,314
-    -   **いいね数: 2,341**
-    -   出演者: 
+    -   視聴数: 195,761
+    -   **いいね数: 2,591**
+    -   出演者: [石丸伸二](/rehacq_fan/people/石丸伸二 "wikilink"), [箕輪厚介](/rehacq_fan/people/箕輪厚介 "wikilink"), [鈴木おさむ](/rehacq_fan/people/鈴木おさむ "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/noZuNdJCG9I/hqdefault.jpg)](https://www.youtube.com/watch?v=noZuNdJCG9I)
 1.  [【高橋弘樹vs経済評論家】持ち家と賃貸どちらが得？勝間流お金の増やし方とは？【ReHacQvs勝間和代】](/rehacq_fan/ids/q70IH6ZmsAI "wikilink")
     -   公開日: 2026-12-16
-    -   視聴数: 199,548
-    -   **いいね数: 2,111**
-    -   出演者: 
+    -   視聴数: 239,071
+    -   **いいね数: 2,310**
+    -   出演者: [勝間和代](/rehacq_fan/people/勝間和代 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/q70IH6ZmsAI/hqdefault.jpg)](https://www.youtube.com/watch?v=q70IH6ZmsAI)
 1.  [【朝倉慶vsバンクアカデミー】ドル円・金利・米国株…半導体の先は？年末年始・相場の行方を考える！【小林亮平&ReHacQ】](/rehacq_fan/ids/kT1aJSZZE0 "wikilink")
     -   公開日: 2026-12-16
-    -   視聴数: 112,755
-    -   **いいね数: 644**
-    -   出演者: 
+    -   視聴数: 118,190
+    -   **いいね数: 664**
+    -   出演者: [小林亮平](/rehacq_fan/people/小林亮平 "wikilink"), [朝倉慶](/rehacq_fan/people/朝倉慶 "wikilink")
     - [![](https://img.youtube.com/vi/_kT1aJSZZE0/hqdefault.jpg)](https://www.youtube.com/watch?v=_kT1aJSZZE0)
 1.  [【野村泰紀vsひろゆき】第2回！宇宙についてなんでも聞いて！天才物理学者が視聴者の質問にガチ回答！【ReHacQ生配信】](/rehacq_fan/ids/QDfiKjKPVzU "wikilink")
     -   公開日: 2026-12-15
-    -   視聴数: 586,543
-    -   **いいね数: 3,504**
+    -   視聴数: 602,386
+    -   **いいね数: 3,578**
     -   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), [野村泰紀](/rehacq_fan/people/野村泰紀 "wikilink")
     - [![](https://img.youtube.com/vi/QDfiKjKPVzU/hqdefault.jpg)](https://www.youtube.com/watch?v=QDfiKjKPVzU)
 
@@ -34,20 +34,20 @@
 ## 最近の人気動画
 1.  [【野村泰紀vsひろゆき】第2回！宇宙についてなんでも聞いて！天才物理学者が視聴者の質問にガチ回答！【ReHacQ生配信】](/rehacq_fan/ids/QDfiKjKPVzU "wikilink")
     -   公開日: 2026-12-15
-    -   視聴数: 586,543
-    -   **いいね数: 3,504**
+    -   視聴数: 602,386
+    -   **いいね数: 3,578**
     -   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), [野村泰紀](/rehacq_fan/people/野村泰紀 "wikilink")
     - [![](https://img.youtube.com/vi/QDfiKjKPVzU/hqdefault.jpg)](https://www.youtube.com/watch?v=QDfiKjKPVzU)
 1.  [【ReHacQ生配信】投資家まったり忘年会2026！【テスタvs井村俊哉vs高橋弘樹】](/rehacq_fan/ids/M7UfIAFYGPk "wikilink")
     -   公開日: 2026-12-12
-    -   視聴数: 519,442
-    -   **いいね数: 2,929**
+    -   視聴数: 520,341
+    -   **いいね数: 2,933**
     -   出演者: [テスタ](/rehacq_fan/people/テスタ "wikilink"), [井村俊哉](/rehacq_fan/people/井村俊哉 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/M7UfIAFYGPk/hqdefault.jpg)](https://www.youtube.com/watch?v=M7UfIAFYGPk)
 1.  [【まったり緊急生配信】ReHacQの経営危機説について【高橋弘樹】](/rehacq_fan/ids/hKIfqh1nCdU "wikilink")
     -   公開日: 2026-12-11
-    -   視聴数: 686,967
-    -   **いいね数: 4,075**
+    -   視聴数: 687,313
+    -   **いいね数: 4,077**
     -   出演者: [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/hKIfqh1nCdU/hqdefault.jpg)](https://www.youtube.com/watch?v=hKIfqh1nCdU)
 1.  [【ReHacQ生配信】選挙ドットコム編集長が緊急出演...メディアの在り方とは？【高橋弘樹vs鈴木邦和】](/rehacq_fan/ids/qRhbf9fdwLw "wikilink")
@@ -76,7 +76,7 @@
 ## 時系列データ
 #### [2026年12月](videos/202612 "wikilink")
 
--   動画数: 43, 視聴数: 13,200,563, いいね数: 89,808
+-   動画数: 43, 視聴数: 13,333,269, いいね数: 90,406
 
 #### [2026年11月](videos/202611 "wikilink")
 
@@ -84,7 +84,7 @@
 
 #### [2026年10月](videos/202610 "wikilink")
 
--   動画数: 81, 視聴数: 36,813,336, いいね数: 239,238
+-   動画数: 81, 視聴数: 36,814,011, いいね数: 239,241
 
 #### [2026年09月](videos/202609 "wikilink")
 
@@ -112,23 +112,23 @@
 
 #### [2026年03月](videos/202603 "wikilink")
 
--   動画数: 89, 視聴数: 26,221,106, いいね数: 305,842
+-   動画数: 89, 視聴数: 26,223,153, いいね数: 305,855
 
 #### [2026年02月](videos/202602 "wikilink")
 
--   動画数: 98, 視聴数: 27,369,389, いいね数: 368,273
+-   動画数: 98, 視聴数: 27,369,636, いいね数: 368,272
 
 #### [2026年01月](videos/202601 "wikilink")
 
--   動画数: 90, 視聴数: 25,934,971, いいね数: 347,629
+-   動画数: 90, 視聴数: 25,934,999, いいね数: 347,630
 
 #### [2025年12月](videos/202512 "wikilink")
 
--   動画数: 83, 視聴数: 22,678,262, いいね数: 236,735
+-   動画数: 83, 視聴数: 22,679,339, いいね数: 236,736
 
 #### [2025年11月](videos/202511 "wikilink")
 
--   動画数: 79, 視聴数: 14,690,742, いいね数: 189,892
+-   動画数: 79, 視聴数: 14,690,857, いいね数: 189,893
 
 #### [2025年10月](videos/202510 "wikilink")
 
@@ -136,7 +136,7 @@
 
 #### [2025年09月](videos/202509 "wikilink")
 
--   動画数: 87, 視聴数: 19,486,236, いいね数: 287,564
+-   動画数: 87, 視聴数: 19,487,318, いいね数: 287,564
 
 #### [2025年08月](videos/202508 "wikilink")
 
@@ -156,7 +156,7 @@
 
 #### [2025年04月](videos/202504 "wikilink")
 
--   動画数: 58, 視聴数: 24,430,329, いいね数: 357,056
+-   動画数: 58, 視聴数: 24,430,388, いいね数: 357,056
 
 #### [2025年03月](videos/202503 "wikilink")
 
@@ -204,11 +204,11 @@
 
 #### [2024年04月](videos/202404 "wikilink")
 
--   動画数: 34, 視聴数: 10,690,316, いいね数: 104,491
+-   動画数: 34, 視聴数: 10,690,339, いいね数: 104,491
 
 #### [2024年03月](videos/202403 "wikilink")
 
--   動画数: 44, 視聴数: 10,383,443, いいね数: 117,519
+-   動画数: 44, 視聴数: 10,383,604, いいね数: 117,519
 
 #### [2024年02月](videos/202402 "wikilink")
 
@@ -224,7 +224,7 @@
 
 #### [2023年11月](videos/202311 "wikilink")
 
--   動画数: 25, 視聴数: 14,307,671, いいね数: 147,622
+-   動画数: 25, 視聴数: 14,307,997, いいね数: 147,624
 
 #### [2023年10月](videos/202310 "wikilink")
 
@@ -248,15 +248,15 @@
 
 #### [2023年05月](videos/202305 "wikilink")
 
--   動画数: 24, 視聴数: 7,512,163, いいね数: 112,413
+-   動画数: 24, 視聴数: 7,512,244, いいね数: 112,414
 
 #### [2023年04月](videos/202304 "wikilink")
 
--   動画数: 29, 視聴数: 6,949,246, いいね数: 105,932
+-   動画数: 29, 視聴数: 6,949,675, いいね数: 105,935
 
 #### [2023年03月](videos/202303 "wikilink")
 
 -   動画数: 14, 視聴数: 8,591,662, いいね数: 142,528
 
 ---
-2026-12-16 23:15
+2026-12-17 00:15

@@ -3,4 +3,4 @@
 -   公開日: 2025-08-16
 -   視聴数: 99,212
 -   **いいね数: 343**
--   出演者: 小林亮平, [横川楓](/rehacq_fan/people/横川楓 "wikilink")
+-   出演者: [小林亮平](/rehacq_fan/people/小林亮平 "wikilink"), [横川楓](/rehacq_fan/people/横川楓 "wikilink")

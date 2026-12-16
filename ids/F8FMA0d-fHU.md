@@ -3,4 +3,4 @@
 -   公開日: 2026-01-01
 -   視聴数: 819,193
 -   **いいね数: 12,609**
--   出演者: 勝間和代, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
+-   出演者: [勝間和代](/rehacq_fan/people/勝間和代 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
