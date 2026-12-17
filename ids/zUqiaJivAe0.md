@@ -3,4 +3,4 @@
 -   公開日: 2025-03-19
 -   視聴数: 245,800
 -   **いいね数: 3,428**
--   出演者: 武藤千春, [箕輪厚介](/rehacq_fan/people/箕輪厚介 "wikilink")
+-   出演者: [武藤千春](/rehacq_fan/people/武藤千春 "wikilink"), [箕輪厚介](/rehacq_fan/people/箕輪厚介 "wikilink")
