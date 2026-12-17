@@ -1,6 +1,6 @@
 ### [【高橋弘樹vs武藤千春】「やりたいこと全部やる」E-girls辞め見つけた幸福論...長野・小諸のリアルな生活...ReHacQ長野支局長就任？](https://www.youtube.com/watch?v=HvTKMQ9Z2ZI)
 [![](https://img.youtube.com/vi/HvTKMQ9Z2ZI/sddefault.jpg)](https://www.youtube.com/watch?v=HvTKMQ9Z2ZI)
 -   公開日: 2026-12-17
--   視聴数: 71,017
--   **いいね数: 496**
+-   視聴数: 76,008
+-   **いいね数: 516**
 -   出演者: 
