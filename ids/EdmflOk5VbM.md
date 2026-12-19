@@ -1,6 +1,6 @@
 ### [【高橋弘樹vs自民党】29歳で国連の要職に！日銀・国連を経て政治家へ…エリート人生の裏側と日本外交の課題とは？【ReHacQvsえりアルフィヤ】](https://www.youtube.com/watch?v=EdmflOk5VbM)
 [![](https://img.youtube.com/vi/EdmflOk5VbM/sddefault.jpg)](https://www.youtube.com/watch?v=EdmflOk5VbM)
 -   公開日: 2026-12-15
--   視聴数: 204,258
--   **いいね数: 1,696**
+-   視聴数: 205,996
+-   **いいね数: 1,712**
 -   出演者: えりアルフィヤ, [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")

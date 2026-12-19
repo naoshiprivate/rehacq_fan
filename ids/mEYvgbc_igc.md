@@ -1,6 +1,6 @@
 ### [【利上げ＆物価高】日本、景気後退か!? 日本経済が抱える構造的な問題とは!?【永濱利廣＆嶋津洋樹＆森本智子＆ReHacQ】](https://www.youtube.com/watch?v=mEYvgbc_igc)
 [![](https://img.youtube.com/vi/mEYvgbc_igc/sddefault.jpg)](https://www.youtube.com/watch?v=mEYvgbc_igc)
 -   公開日: 2026-12-18
--   視聴数: 107,470
--   **いいね数: 374**
+-   視聴数: 125,823
+-   **いいね数: 485**
 -   出演者: 
