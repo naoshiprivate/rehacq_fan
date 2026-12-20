@@ -1,6 +1,6 @@
 ### [【呉座勇一vs高橋弘樹】坂本龍馬は過大評価？英雄像の崩壊…幕末史の新常識とは？【ReHacQ】](https://www.youtube.com/watch?v=OtnZqQyQaWQ)
 [![](https://img.youtube.com/vi/OtnZqQyQaWQ/sddefault.jpg)](https://www.youtube.com/watch?v=OtnZqQyQaWQ)
 -   公開日: 2026-12-20
--   視聴数: 3,337
--   **いいね数: 126**
+-   視聴数: 8,957
+-   **いいね数: 397**
 -   出演者: 
