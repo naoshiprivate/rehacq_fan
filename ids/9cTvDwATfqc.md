@@ -1,6 +1,6 @@
-### [【ReHacQ生配信】群馬県知事と年末生トーク！2026年の総括と2027年の展望【高橋弘樹vs山本一太】](https://www.youtube.com/watch?v=9cTvDwATfqc)
+### [【高橋弘樹vs山本一太】群馬県知事と年末生トーク！2026年の総括と2027年の展望【ReHacQ生配信】](https://www.youtube.com/watch?v=9cTvDwATfqc)
 [![](https://img.youtube.com/vi/9cTvDwATfqc/sddefault.jpg)](https://www.youtube.com/watch?v=9cTvDwATfqc)
 -   公開日: 2026-12-22
--   視聴数: 2,480
--   **いいね数: 96**
+-   視聴数: 21,616
+-   **いいね数: 350**
 -   出演者: 

@@ -1,16 +1,16 @@
 # TETSUYAの出演動画
 
 - 出演本数: 6
-- 平均視聴数: 176,938
+- 平均視聴数: 176,960
 - 平均いいね数: 2,062
-- [エンゲージメント](/rehacq_fan/engagement) (いいね/視聴数x100): 1.17
+- [エンゲージメント](/rehacq_fan/engagement) (いいね/視聴数x100): 1.16
 
 
 ----
 
 1.  [【ひろゆきvsアフリカ旅】棺桶工場で衝撃！コーラの棺桶？EXILEが絶句【ReHacQ旅】](/rehacq_fan/ids/WsXY3apN3BM "wikilink")
     -   公開日: 2025-02-08
-    -   視聴数: 78,075
+    -   視聴数: 78,203
     -   **いいね数: 1,101**
     -   出演者: [TETSUYA](/rehacq_fan/people/TETSUYA "wikilink"), [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink")
     - [![](https://img.youtube.com/vi/WsXY3apN3BM/hqdefault.jpg)](https://www.youtube.com/watch?v=WsXY3apN3BM)
