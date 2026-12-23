@@ -1,6 +1,6 @@
 ### [Twitterの波が来てる!?　ホリエモンのTwitter運用術！](https://www.youtube.com/watch?v=FTD4BGVEelw)
 [![](https://img.youtube.com/vi/FTD4BGVEelw/sddefault.jpg)](https://www.youtube.com/watch?v=FTD4BGVEelw)
 -   公開日: 2023-07-09
--   視聴数: 42,806
--   **いいね数: 372**
+-   視聴数: 43,005
+-   **いいね数: 374**
 -   出演者: 
