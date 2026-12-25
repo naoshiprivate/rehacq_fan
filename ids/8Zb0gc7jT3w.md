@@ -3,4 +3,4 @@
 -   公開日: 2026-03-12
 -   視聴数: 89,856
 -   **いいね数: 1,268**
--   出演者: 川北省吾, [須賀川拓](/rehacq_fan/people/須賀川拓 "wikilink")
+-   出演者: [川北省吾](/rehacq_fan/people/川北省吾 "wikilink"), [須賀川拓](/rehacq_fan/people/須賀川拓 "wikilink")
