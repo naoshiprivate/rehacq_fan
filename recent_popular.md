@@ -1,31 +1,31 @@
 1.  [【高橋弘樹vs経済評論家】勝間流NISAの活用法！働きすぎは損？仕事は1日◯時間！【ReHacQvs勝間和代】](/rehacq_fan/ids/ddff618Tbno "wikilink")
     -   公開日: 2026-12-23
-    -   視聴数: 619,123
-    -   **いいね数: 6,040**
+    -   視聴数: 632,379
+    -   **いいね数: 6,134**
     -   出演者: [勝間和代](/rehacq_fan/people/勝間和代 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/ddff618Tbno/hqdefault.jpg)](https://www.youtube.com/watch?v=ddff618Tbno)
 1.  [【ReHacQ生配信】衝撃発覚！「政治とカネ」…高級料亭1日220万！ヴィトン・寿司…【高橋弘樹vs西田亮介vs西田尚史】](/rehacq_fan/ids/vfTuB-WUgPU "wikilink")
     -   公開日: 2026-12-21
-    -   視聴数: 555,469
-    -   **いいね数: 2,895**
+    -   視聴数: 557,910
+    -   **いいね数: 2,899**
     -   出演者: [西田亮介](/rehacq_fan/people/西田亮介 "wikilink"), [西田尚史](/rehacq_fan/people/西田尚史 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/vfTuB-WUgPU/hqdefault.jpg)](https://www.youtube.com/watch?v=vfTuB-WUgPU)
 1.  [【ReHacQ vs 水原一平】26億円の不正送金…なぜ大谷翔平は気づかなかった？ギャンブル沼に落ちた通訳の真実【箕輪厚介vs水谷竹秀】](/rehacq_fan/ids/zt1GL0U1xRg "wikilink")
     -   公開日: 2026-12-20
-    -   視聴数: 828,786
-    -   **いいね数: 4,224**
+    -   視聴数: 832,956
+    -   **いいね数: 4,234**
     -   出演者: 水谷竹秀, [箕輪厚介](/rehacq_fan/people/箕輪厚介 "wikilink")
     - [![](https://img.youtube.com/vi/zt1GL0U1xRg/hqdefault.jpg)](https://www.youtube.com/watch?v=zt1GL0U1xRg)
 1.  [【呉座勇一vs高橋弘樹】坂本龍馬の評価は？英雄像の崩壊…幕末史の新常識とは？【ReHacQ】](/rehacq_fan/ids/OtnZqQyQaWQ "wikilink")
     -   公開日: 2026-12-20
-    -   視聴数: 642,987
-    -   **いいね数: 3,309**
+    -   視聴数: 651,016
+    -   **いいね数: 3,323**
     -   出演者: [呉座勇一](/rehacq_fan/people/呉座勇一 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/OtnZqQyQaWQ/hqdefault.jpg)](https://www.youtube.com/watch?v=OtnZqQyQaWQ)
 1.  [【高橋弘樹vsひろゆき】日銀が利上げ！住宅ローンどうなる？【ReHacQ生配信】](/rehacq_fan/ids/ii9KZBBBlTE "wikilink")
     -   公開日: 2026-12-19
-    -   視聴数: 937,415
-    -   **いいね数: 4,593**
+    -   視聴数: 946,408
+    -   **いいね数: 4,627**
     -   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/ii9KZBBBlTE/hqdefault.jpg)](https://www.youtube.com/watch?v=ii9KZBBBlTE)
 
