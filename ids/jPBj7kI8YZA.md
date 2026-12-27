@@ -1,6 +1,6 @@
 ### [【石丸伸二vs健康】衝撃の２週間 食生活を本邦初公開！自炊ほぼゼロなのに超ストイック食とは？【高橋弘樹vs日清食品・佐藤真有美】](https://www.youtube.com/watch?v=jPBj7kI8YZA)
 [![](https://img.youtube.com/vi/jPBj7kI8YZA/sddefault.jpg)](https://www.youtube.com/watch?v=jPBj7kI8YZA)
--   公開日: 2026-12-25
--   視聴数: 10
--   **いいね数: 33**
+-   公開日: 2026-12-27
+-   視聴数: 3,568
+-   **いいね数: 407**
 -   出演者: 
