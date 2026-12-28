@@ -1,6 +1,6 @@
 ### [【東大理ⅢvsReHacQ】河野玄斗と「勉強って楽しいよね」と雑談【弁護士・医師・会計士…全部合格】](https://www.youtube.com/watch?v=XY7gWqzenxk)
 [![](https://img.youtube.com/vi/XY7gWqzenxk/sddefault.jpg)](https://www.youtube.com/watch?v=XY7gWqzenxk)
 -   公開日: 2024-02-09
--   視聴数: 221,772
--   **いいね数: 3,302**
+-   視聴数: 222,981
+-   **いいね数: 3,306**
 -   出演者: [河野玄斗](/rehacq_fan/people/河野玄斗 "wikilink")
