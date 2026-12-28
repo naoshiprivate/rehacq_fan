@@ -1,6 +1,6 @@
 ### [【高橋弘樹vs角川歴彦】東京五輪汚職事件。226日の勾留…人質司法の闇とは【ReHacQvs郷原信郎】](https://www.youtube.com/watch?v=3rsYgFcwjaA)
 [![](https://img.youtube.com/vi/3rsYgFcwjaA/sddefault.jpg)](https://www.youtube.com/watch?v=3rsYgFcwjaA)
 -   公開日: 2026-12-25
--   視聴数: 160,481
--   **いいね数: 972**
+-   視聴数: 160,925
+-   **いいね数: 974**
 -   出演者: 角川歴彦, [郷原信郎](/rehacq_fan/people/郷原信郎 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
