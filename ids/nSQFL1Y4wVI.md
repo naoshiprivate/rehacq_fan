@@ -3,4 +3,4 @@
 -   公開日: 2026-11-06
 -   視聴数: 236,628
 -   **いいね数: 1,532**
--   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), [今野忍](/rehacq_fan/people/今野忍 "wikilink"), 東国原英夫
+-   出演者: [ひろゆき](/rehacq_fan/people/ひろゆき "wikilink"), [今野忍](/rehacq_fan/people/今野忍 "wikilink"), [東国原英夫](/rehacq_fan/people/東国原英夫 "wikilink")
