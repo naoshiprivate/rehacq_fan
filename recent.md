@@ -1,31 +1,31 @@
 1.  [【ReHacQ vs 水原一平】一平はいつか全てを語る…死ぬまでに書きたい"独白"と大谷翔平への影響【水谷竹秀vs箕輪厚介】](/rehacq_fan/ids/TCf1IScD5l4 "wikilink")
     -   公開日: 2026-12-29
-    -   視聴数: 40,260
-    -   **いいね数: 392**
+    -   視聴数: 99,257
+    -   **いいね数: 552**
     -   出演者: 水谷竹秀, [箕輪厚介](/rehacq_fan/people/箕輪厚介 "wikilink")
     - [![](https://img.youtube.com/vi/TCf1IScD5l4/hqdefault.jpg)](https://www.youtube.com/watch?v=TCf1IScD5l4)
 1.  [【ひろゆきvs大学の未来】英語はもう不要？現役学生ひろゆきが語るAI時代の大学教育とは【 ReHacQ vs ZEN大学】](/rehacq_fan/ids/NIcpCEzdG3Y "wikilink")
     -   公開日: 2026-12-29
-    -   視聴数: 178,201
-    -   **いいね数: 967**
+    -   視聴数: 220,363
+    -   **いいね数: 1,100**
     -   出演者: 
     - [![](https://img.youtube.com/vi/NIcpCEzdG3Y/hqdefault.jpg)](https://www.youtube.com/watch?v=NIcpCEzdG3Y)
 1.  [【呉座勇一vs高橋弘樹】まったり歴史雑談配信【ReHacQ生配信】](/rehacq_fan/ids/9v48DpaFLtg "wikilink")
     -   公開日: 2026-12-28
-    -   視聴数: 277,153
-    -   **いいね数: 1,731**
+    -   視聴数: 302,894
+    -   **いいね数: 1,814**
     -   出演者: [呉座勇一](/rehacq_fan/people/呉座勇一 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/9v48DpaFLtg/hqdefault.jpg)](https://www.youtube.com/watch?v=9v48DpaFLtg)
 1.  [【東国原英夫vs高橋弘樹】16年ぶりの知事復帰！どげんかせんといかん・リターンズ！？【ReHacQ生配信】](/rehacq_fan/ids/o6QucoTkxsc "wikilink")
     -   公開日: 2026-12-28
-    -   視聴数: 504,075
-    -   **いいね数: 4,126**
+    -   視聴数: 526,885
+    -   **いいね数: 4,232**
     -   出演者: [東国原英夫](/rehacq_fan/people/東国原英夫 "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
     - [![](https://img.youtube.com/vi/o6QucoTkxsc/hqdefault.jpg)](https://www.youtube.com/watch?v=o6QucoTkxsc)
 1.  [【肉乃小路ニクヨvsいじめ】いじめを脳から考える…なぜやめられない？加害者の共通点とは？【ReHacQ】](/rehacq_fan/ids/lAy8sCFhFGw "wikilink")
     -   公開日: 2026-12-28
-    -   視聴数: 76,421
-    -   **いいね数: 647**
+    -   視聴数: 79,746
+    -   **いいね数: 666**
     -   出演者: 加藤俊徳, [肉乃小路ニクヨ](/rehacq_fan/people/肉乃小路ニクヨ "wikilink")
     - [![](https://img.youtube.com/vi/lAy8sCFhFGw/hqdefault.jpg)](https://www.youtube.com/watch?v=lAy8sCFhFGw)
 
