@@ -2,5 +2,5 @@
 [![](https://img.youtube.com/vi/erUS83rTgIs/sddefault.jpg)](https://www.youtube.com/watch?v=erUS83rTgIs)
 -   公開日: 2026-12-30
 -   視聴数: 5
--   **いいね数: 5**
+-   **いいね数: 7**
 -   出演者: 
