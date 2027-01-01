@@ -1,6 +1,6 @@
 ### [【鈴木おさむ&高橋弘樹】ナオキマンドラマの裏側...IPをナメるな！【ReHacQ生配信】](https://www.youtube.com/watch?v=vDcRfM7T-G4)
 [![](https://img.youtube.com/vi/vDcRfM7T-G4/sddefault.jpg)](https://www.youtube.com/watch?v=vDcRfM7T-G4)
 -   公開日: 2026-12-27
--   視聴数: 200,241
--   **いいね数: 1,323**
+-   視聴数: 201,530
+-   **いいね数: 1,334**
 -   出演者: [鈴木おさむ](/rehacq_fan/people/鈴木おさむ "wikilink"), [高橋弘樹](/rehacq_fan/people/高橋弘樹 "wikilink")
