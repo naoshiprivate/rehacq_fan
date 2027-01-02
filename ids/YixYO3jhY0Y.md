@@ -2,5 +2,5 @@
 [![](https://img.youtube.com/vi/YixYO3jhY0Y/sddefault.jpg)](https://www.youtube.com/watch?v=YixYO3jhY0Y)
 -   公開日: 2026-12-28
 -   視聴数: 5
--   **いいね数: 20**
+-   **いいね数: 21**
 -   出演者: [田中渓](/rehacq_fan/people/田中渓 "wikilink"), 石原良純
